@@ -1,0 +1,11 @@
+services:
+  lab:
+    platform: linux/amd64
+    build: .
+    network_mode: none
+    volumes:
+      - .:/asm:ro
+    tmpfs:
+      - /tmp:exec
+    stdin_open: true
+    tty: true

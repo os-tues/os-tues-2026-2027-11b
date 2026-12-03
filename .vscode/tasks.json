@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Bootloader: build image",
+      "type": "process",
+      "command": "docker",
+      "args": ["compose", "build"],
+      "options": { "cwd": "${workspaceFolder}/practice/01-bootloader" },
+      "problemMatcher": [],
+      "group": "build",
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      "label": "Bootloader: open lab",
+      "type": "process",
+      "command": "docker",
+      "args": ["compose", "run", "--rm", "lab"],
+      "options": { "cwd": "${workspaceFolder}/practice/01-bootloader" },
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "focus": true, "panel": "dedicated" },
+      "runOptions": { "instanceLimit": 1 }
+    }
+  ]
+}

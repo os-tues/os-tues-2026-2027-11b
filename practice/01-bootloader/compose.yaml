@@ -1,0 +1,11 @@
+services:
+  lab:
+    image: os-tues-11b-bootloader
+    build: .
+    network_mode: none
+    volumes:
+      - ./asm:/asm:ro
+    tmpfs:
+      - /tmp
+    stdin_open: true
+    tty: true

@@ -1,0 +1,20 @@
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.history/
+.env
+
+# Generated binaries and build output.
+build/
+*.bin
+*.img
+*.o
+*.obj
+*.elf
+*.out
+*.exe
+*.lst
+*.map
